@@ -1,1 +1,5 @@
 EWBSecret.h
+diagrama_foucault.py
+diagrama_foucault.png
+*.pyc
+__pycache__/
